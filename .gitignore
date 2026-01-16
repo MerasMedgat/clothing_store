@@ -1,0 +1,27 @@
+
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+
+# Environment
+.env
+
+# Logs
+*.log
+django.log
+security.log
+debug.log
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual environment
+venv/
+
+# Media files
+media/
